@@ -1,2 +1,6 @@
 # GearCalc
-Creo Parametric 기어 설계 애드인 (GearCalc)
+
+Creo Parametric용 기어 설계 애드인. 기어 계산(기하·강도)부터 Creo 부품·어셈블리 생성까지 한 창에서 처리합니다.
+
+- 설치 파일과 설명서는 오른쪽 **Releases** 에서 내려받으세요.
+- 설치 후 30일 동안 등록 없이 사용할 수 있습니다.
